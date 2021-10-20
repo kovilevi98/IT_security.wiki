@@ -14,12 +14,14 @@ o CAFF funkcionalitás: feltöltés, letöltés, keresés, kommentek hozzáfűz�
 ![usecase2_table](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image10.PNG)
 
 
-THREAT, RISK, VULNERABILITY ANALYSIS
-ADATFOLYAM DIAGRAM
+# THREAT, RISK, VULNERABILITY ANALYSIS
+## ADATFOLYAM DIAGRAM
+![adatfolyam](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image9.png)
 
-THREAT-EK
+## THREAT-EK
+![threat](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image1.png)
 
-ABUSE CASE-EK
+## ABUSE CASE-EK
 Spoofing:
   - access token
   - megjelenített név
@@ -52,7 +54,8 @@ Denial of Service:
 Elevation of Privilege:
   - CAFF feldolgozó kihasználása
   - végpontok authorizációja
-BIZTONSÁGI MECHANIZMUSOK
+
+## BIZTONSÁGI MECHANIZMUSOK
 Spoofing:
   - JWT tokenek használata
   - jelszó házirend
@@ -85,33 +88,37 @@ Elevation of Privilege:
   - CAFF feldolgozó tesztelése
   - authorizáció tesztelése
 
-DESIGN
+# DESIGN
 
+## Komponens diagram
+![uml1](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image2.png)
 
-Komponens diagram
+## Sikeres feltöltés
+![uml2](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image6.png)
 
-Sikeres feltöltés
+## Sikertelen feltöltés
+![uml3](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image4.png)
 
-Sikertelen feltöltés
+## Sikeres felhasználói adat módosítás
+![uml4](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image7.png)
 
-Sikeres felhasználói adat módosítás
+## Sikertelen felhasználói adat módosítás
+![uml5](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image8.png)
 
-Sikertelen felhasználói adat módosítás
-
-TESZTELÉSI TERVEK
-Funkcionális tesztelés (1 pont)
-Biztonsági tesztelés
-o Coding standard kiválasztva (1 pont)
+# TESZTELÉSI TERVEK
+## Funkcionális tesztelés 
+## Biztonsági tesztelés
+o Coding standard kiválasztva 
 
 A tárgyhonlapon talált ajánlott coding standard-ok alapján a SEI CERT coding standards-ot választottuk. Azokhoz a fejlesztő környezetekhet, nyelvekhez amihet nem található meg ez a standard(pl: Flutter) ott az aktuális nyelv ajánlásait fogjuk követni.
 
-o Coding standard betartásához statikus elemző (1 pont)
+o Coding standard betartásához statikus elemző 
 
 Az adott fejlesztő környezethet megtalálható Linter plugint fogjuk használni, aminek a kiválasztott coding standad-ot meg lehet adni.
 
 A csapat repository-hoz a SonarCloud rendszerét kötjük be, így mindegy egyes commit-nál illetve pull requestnél lefut egy plusz statikus teszt.
 
-o Natív CAFF parser dinamikus tesztelése (1 pont)
+o Natív CAFF parser dinamikus tesztelése 
 
 A parser teszteléséhez egyrész unit teszteket készítünk melyek a kapott teszt fájlokkal próbálják ki a parsert. Másrészt integrációs tesztként az API végpontokon keresztül töltjük fel a fájlokat és úgy hívjuk meg a parser modult.
 
