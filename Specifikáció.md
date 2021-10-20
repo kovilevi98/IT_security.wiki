@@ -1,6 +1,4 @@
-vihima06@crysys.hu 
-
-Specifikáció
+# Specifikáció
 
 # KÖVETELMÉNYEK
 
@@ -9,32 +7,11 @@ o User management: regisztráció, login, admin felhasználó törléssel és ad
 ![usecase1](https://github.com/kovilevi98/IT_security/blob/72bb920f148b7a30c75637570cacf58671a09e10/images/image5.png)
 
 ![usecase1_table](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image11.PNG)
-o CAFF funkcionalitás: feltöltés, letöltés, keresés, kommentek hozzáfűzése (1 pont)
 
+o CAFF funkcionalitás: feltöltés, letöltés, keresés, kommentek hozzáfűzése
+![usecase2](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image3.png)
 
-Cím
-CAFF műveletek
-Leírás
-A felhasználó CAFF műveletei
-Actor
-User
-Forgatókönyv
-1.A felhasználó feltölt egy fájlt 
-1.A A felhasználó helyes adatokat ad meg, megtörténik a feltöltés
-1.B A felhasználó hibás adatokat ad meg, sikertelen a feltöltés
-Forgatókönyv
-1.A felhasználó letölt egy fájlt
-1.A Sikeres a letöltés
-1.B Sikertelen a letöltés
-Forgatókönyv
-1.A felhasználó keres egy elemet
-1.A Sikeres a keresés
-1.B Sikertelen a keresés
-Forgatókönyv
-1.A felhasználó keres egy elemet
-1.A Sikeres a keresés
-1.B Sikertelen a keresés
-
+![usecase2_table](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image10.PNG)
 
 
 THREAT, RISK, VULNERABILITY ANALYSIS
