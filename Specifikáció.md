@@ -8,32 +8,7 @@ Specifikáció
 o User management: regisztráció, login, admin felhasználó törléssel és adatmódosítással
 ![usecase1](https://github.com/kovilevi98/IT_security/blob/72bb920f148b7a30c75637570cacf58671a09e10/images/image5.png)
 
-
-Cím
-User managment
-Leírás
-A felhasználó managment interakciói
-Actor
-User, Admin user
-Forgatókönyv
-1.A felhasználó regisztrál
-1.A A felhasználó helyes adatokat ad meg, megtörténik a regisztráció
-1.B A felhasználó hibás adatokat ad meg, sikertelen a regisztráció
-Forgatókönyv
-1.A felhasználó bejelentkezik
-1.A A felhasználó helyes adatokat ad meg, megtörténik a belépés
-1.B A felhasználó hibás adatokat ad meg, sikertelen a belépés
-Forgatókönyv
-1.A felhasználó töröl egy elemet
-1.A A felhasználó töröl egy elemet
-1.B A felhasználó nem admin user, ezért sikertelen a törlés
-Forgatókönyv
-1.A felhasználó módosít egy elemet
-1.A A felhasználó helyes adatokat ad meg,sikeres az adatmódosítás
-1.B A felhasználó nem admin user, ezért sikertelen a törlés
-
-
-
+![usecase1_table](https://github.com/kovilevi98/IT_security/blob/e7ec8483a2c1d01289c99c9b124bbd134009c141/images/image11.PNG)
 o CAFF funkcionalitás: feltöltés, letöltés, keresés, kommentek hozzáfűzése (1 pont)
 
 
