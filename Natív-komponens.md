@@ -1,0 +1,1 @@
+A natív komponens a `IT_security\Nativ\Caffer\` mappában kiadott make paranccsal fordítható. g++ fordító szükséges hozzá. Az így kapott `main` program paranccsori argumentumként várja a caff fájl abszolút elérési útját és egy lehetőleg üres mappa abszolút elérési útját (per jellel a végén!), ahová a generált képek és metaadatok kerülnek majd.
