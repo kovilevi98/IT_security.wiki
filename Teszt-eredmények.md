@@ -10,3 +10,13 @@ A /Nativ/caffs/invalid/ mappában található teszt fájlok úgy lettek elkész�
 
 A következő kivételeket kaptuk az egyes esetekben (minden teszteset hibás fájlt jelzett):
 ![nativ teszt fájlok](https://github.com/kovilevi98/IT_security/raw/main/images/image12.png.png)
+
+## Static analytic tesztelés
+A következőkben az egyes teszteken külön-külön végeztük el a statikus analízist.
+
+### Mobile
+A fejlesztés során az adnroid studio beépített SonarLint pluginját használtunk, melyhez a dart nyelvhez talált szabványt adtam meg. A fejlesztés során többször is futattam, így a kész kódon futattam sem talál már problémát.
+![sonat lint](https://github.com/kovilevi98/IT_security/main/images/13.PNG)
+
+Végül a SonarQube statikus tesztelőjét is használtam, ahol csak minimális code smell keletkezett, de azok is csak generált fájlban találhatóak meg.
+![sonat qube1](https://github.com/kovilevi98/IT_security/main/images/14.PNG)
