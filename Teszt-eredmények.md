@@ -16,7 +16,7 @@ A következőkben az egyes teszteken külön-külön végeztük el a statikus an
 
 ### Mobile
 A fejlesztés során az adnroid studio beépített SonarLint pluginját használtunk, melyhez a dart nyelvhez talált szabványt adtam meg. A fejlesztés során többször is futattam, így a kész kódon futattam sem talál már problémát.
-![sonat lint](https://github.com/kovilevi98/IT_security/main/images/13.PNG)
+![sonat lint](https://github.com/kovilevi98/IT_security/raw/main/images/13.PNG)
 
 Végül a SonarQube statikus tesztelőjét is használtam, ahol csak minimális code smell keletkezett, de azok is csak generált fájlban találhatóak meg.
-![sonat qube1](https://github.com/kovilevi98/IT_security/main/images/14.PNG)
+![sonat qube1](https://github.com/kovilevi98/IT_security/raw/main/images/14.PNG)
