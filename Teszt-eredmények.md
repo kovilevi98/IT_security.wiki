@@ -5,6 +5,8 @@ A következő kimenetet kaptuk minden esetben (helyenként több alloc-kal és f
 ![valgrind](https://user-images.githubusercontent.com/47641590/143583858-f9d185a4-326b-467a-a12f-1ff6898a0710.PNG)
 
 ## Dinamikus tesztelés
+
+### Natív komponens
 A /Nativ/caffs/invalid/ mappában található teszt fájlok úgy lettek elkészítve, hogy a bennük található adatok ne feleljenek meg a CAFF formátum leírásának. A fálokat a CAFF feldolgozón átfuttatva azt várjuk, hogy a program futása valamilyen hibával leálljon és ezt a feldolgozó jelezze.
 
 A következő kivételeket kaptuk az egyes esetekben (minden teszteset hibás fájlt jelzett):
