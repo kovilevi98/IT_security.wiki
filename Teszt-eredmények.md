@@ -1,4 +1,3 @@
-# Natív komponens
 ## Memória analízis
 A valgrind eszköz használatával lefuttattuk a natív komponenst invalid és valid inputokkal. 
 
