@@ -13,9 +13,7 @@ A következő kivételeket kaptuk az egyes esetekben (minden teszteset hibás f�
 ![nativ teszt fájlok](https://github.com/kovilevi98/IT_security/raw/main/images/image12.png.png)
 
 ### Backend
-Integrációs teszteket írtunk, amelyek végigmennek az API hívási folyamaton logintól feltöltésig. A tesztek in-memory adatbázist használnak. Semmi sem mockolunk.
-
-Natív komponensnél használt fileokat használtuk itt is.
+Integrációs teszteket írtunk, amelyek végigmennek az API hívási folyamaton logintól feltöltésig. A tesztek in-memory adatbázist használnak. Nem mockolunk. Natív komponensnél használt fileokat használtuk itt is.
 
 A tesztek sikeresek lefutottak, nem találtak hibát a működésben.
 
