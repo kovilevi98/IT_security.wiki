@@ -17,6 +17,8 @@ Integrációs teszteket írtunk, amelyek végigmennek az API hívási folyamaton
 
 A tesztek sikeresek lefutottak, nem találtak hibát a működésben.
 
+![teszt eredmények](https://github.com/kovilevi98/IT_security/raw/main/images/integration_test_results.png)
+
 ## Static analytic tesztelés
 A következőkben az egyes teszteken külön-külön végeztük el a statikus analízist.
 
