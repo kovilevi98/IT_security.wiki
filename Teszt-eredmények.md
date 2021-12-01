@@ -33,3 +33,8 @@ Végül a SonarQube statikus tesztelőjét is használtam, ahol csak minimális 
 A natív komponens kódját a CppDepend statikus analízis eszközzel teszteltük. A CppDepend egy figyelmeztetést generált, az egyik függvény nem tartalmazta az ajánlott mennyiségű kommentet. Ezt kijavítva az ellenőrzés nem jelzett hibát vagy code smell-t.
 
 ![nativ statikus teszt](https://github.com/kovilevi98/IT_security/raw/main/images/image15.png)
+
+### Backend
+A Backend alkalmazás statikus elemzésére SonarCloud-ot használtunk, itt egy Github CI pipeline futtatja az analízist és küldi el az eredményeket a SonarCloud számára. Az analízis csak code smell-eket talált, komolyabb hibát nem.
+
+![backend statikus teszt](https://github.com/kovilevi98/IT_security/raw/main/images/backend_sonarcloud.png)
