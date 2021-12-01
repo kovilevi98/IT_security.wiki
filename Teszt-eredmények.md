@@ -37,4 +37,4 @@ A natív komponens kódját a CppDepend statikus analízis eszközzel teszteltü
 ### Backend
 A Backend alkalmazás statikus elemzésére SonarCloud-ot használtunk, itt egy Github CI pipeline futtatja az analízist és küldi el az eredményeket a SonarCloud számára. Az analízis csak code smell-eket talált, komolyabb hibát nem.
 
-![backend statikus teszt](https://github.com/kovilevi98/IT_security/blob/main/images/backend_sonarcloud.png)
+![backend statikus teszt](https://github.com/kovilevi98/IT_security/blob/main/images/backend_sonarcloud.PNG)
