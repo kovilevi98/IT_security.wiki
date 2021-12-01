@@ -28,3 +28,8 @@ A fejlesztés során az adnroid studio beépített SonarLint pluginját használ
 
 Végül a SonarQube statikus tesztelőjét is használtam, ahol csak minimális code smell keletkezett, de azok is csak generált fájlban találhatóak meg.
 ![sonat qube1](https://github.com/kovilevi98/IT_security/raw/main/images/14.PNG)
+
+### Natív komponens
+A natív komponens kódját a CppDepend statikus analízis eszközzel teszteltük. A CppDepend egy figyelmeztetést generált, az egyik függvény nem tartalmazta az ajánlott mennyiségű kommentet. Ezt kijavítva az ellenőrzés nem jelzett hibát vagy code smell-t.
+
+![nativ statikus teszt](https://github.com/kovilevi98/IT_security/raw/main/images/image15.png)
